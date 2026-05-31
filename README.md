@@ -1,73 +1,43 @@
-# React + TypeScript + Vite
+Cinepulse 🎬
+Cinepulse, film severler için geliştirilmiş modern, hızlı ve şık bir arayüze sahip film keşif platformudur. Bu proje, React ve TMDB API kullanılarak, kullanıcıların popüler filmleri keşfetmesini, fragmanlarını izlemesini ve kendi izleme listelerini oluşturmasını sağlar.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🚀 Kullanılan Teknolojiler
+Frontend: React, TypeScript, Tailwind CSS
 
-Currently, two official plugins are available:
+Animasyon: Framer Motion
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+State Management: Context API
 
-## React Compiler
+API: The Movie Database (TMDB) API
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Deployment: Vercel/GitHub
 
-## Expanding the ESLint configuration
+✨ Özellikler
+Gelişmiş Arama: Binlerce film arasından anlık arama yapabilme.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Kategorize Edilmiş İçerik: Aksiyon, Bilim Kurgu, Animasyon ve daha fazlası.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Fragman Desteği: Filmlere tıklandığında YouTube üzerinden fragman oynatma.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+İzleme Listesi: Beğendiğiniz filmleri kişisel listenize ekleme.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Dinamik Tema: Modern ve şık "Cyber" tema tasarımı.
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+🛠 Kurulum
+Projeyi yerel bilgisayarınızda çalıştırmak için şu adımları izleyin:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Repoyu Klonlayın:
+git clone https://github.com/edaborr/Cinepulse.git
+cd Cinepulse
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Paketleri Yükleyin:
+npm install
+
+API Anahtarınızı Yapılandırın:
+Proje dizininde .env dosyası oluşturun ve TMDB API anahtarınızı ekleyin:
+
+Plaintext
+VITE_TMDB_API_KEY=senin_api_anahtarin_buraya
+
+Projeyi Çalıştırın:
+npm run dev
